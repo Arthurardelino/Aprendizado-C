@@ -1,0 +1,10 @@
+{
+  "version": "0.1",
+  "tasks": {
+    "build": {
+      "label": "Compilar C",
+      "command": "gcc",
+      "args": ["${file}", "-o", "${fileBasenameNoExtension}.exe"]
+    }
+  }
+}
